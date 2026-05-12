@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя любимая книга - Дневник Анны Франк</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div class="deco deco--star deco--1" aria-hidden="true">★</div>
+  <div class="deco deco--star deco--2" aria-hidden="true">★</div>
+  <div class="deco deco--book deco--3" aria-hidden="true">📖</div>
+
+  <header class="hero">
+    <div class="hero__ribbon">Учебный проект · 2026</div>
+    <div class="hero__content reveal">
+      <p class="badge">Проект для защиты презентации</p>
+      <h1>Моя любимая книга —<br>«Дневник Анны Франк»</h1>
+      <p class="hero__subtitle">
+        Выполнил ученик 5 «З» класса
+      </p>
+      <p class="hero__author">Кобзарев Тихон</p>
+      <p class="hero__hint">Ниже — мои мысли о книге, плюс немного дополнительных сведений для класса.</p>
+      <div class="hero__actions">
+        <button type="button" class="btn btn-primary" data-scroll="#about">Начать просмотр</button>
+        <button type="button" class="btn btn-light" id="themeBtn">Сменить фон</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc container reveal" aria-label="Содержание страницы">
+    <h2 class="toc__title">Содержание</h2>
+    <ul class="toc__list">
+      <li><a href="#about">Почему я выбрал книгу</a></li>
+      <li><a href="#extra">Дополнительно о дневнике</a></li>
+      <li><a href="#bio-grid">Об Анне и о чём книга</a></li>
+      <li><a href="#timeline">Хронология (кратко)</a></li>
+      <li><a href="#memories">Что запомнилось</a></li>
+      <li><a href="#lessons">Чему учит книга</a></li>
+      <li><a href="#opinion">Моё мнение</a></li>
+      <li><a href="#after">После чтения</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="card card--accent reveal">
+      <h2>Почему я выбрал эту книгу</h2>
+      <p>
+        Моя любимая книга — «Дневник Анны Франк». Мне она нравится, потому что она настоящая и честная.
+        Эту книгу написала девочка Анна Франк, когда ей было почти столько же лет, как многим школьникам.
+        Она писала про свою жизнь, про страх, про надежду и про мечты.
+      </p>
+      <p>
+        Когда я читал, мне было очень интересно, потому что это не выдумка, а реальная история.
+        Я понял, как важно ценить мир, семью и обычные спокойные дни.
+      </p>
+    </section>
+
+    <section id="extra" class="card card--paper reveal">
+      <h2>Дополнительно: зачем вообще читают этот дневник</h2>
+      <p class="lead">
+        Этот блок я добавил сам: здесь не повторяется мой основной текст выше, а просто объясняется контекст для одноклассников.
+      </p>
+      <ul class="checklist">
+        <li>Дневник — это личные записи. Анна писала не «для учебника», а чтобы выговориться и разобраться в чувствах.</li>
+        <li>После войны отец Анны, Отто Франк, помог издать дневник, чтобы люди помнили о произошедшем.</li>
+        <li>В дневнике есть и обычные школьные темы: друзья, уроки, обиды, мечты — поэтому читать его может быть ближе, чем сухую хронику.</li>
+        <li>Книгу часто изучают в школах разных стран, чтобы учиться толерантности и уважению к людям.</li>
+      </ul>
+    </section>
+
+    <section id="bio-grid" class="grid">
+      <article class="card reveal">
+        <h2>Коротко об Анне Франк</h2>
+        <ul>
+          <li>Анна Франк родилась в Германии в 1929 году.</li>
+          <li>Потом ее семья переехала в Нидерланды (Голландию).</li>
+          <li>Во время войны семье пришлось прятаться.</li>
+          <li>Анна начала вести дневник в 13 лет.</li>
+          <li>Она называла дневник «Китти», как будто это ее подруга.</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <h2>О чем эта книга</h2>
+        <ul>
+          <li>О жизни людей, которые скрывались во время войны.</li>
+          <li>О трудностях: тишина, опасность, мало места.</li>
+          <li>О ссорах и примирении в семье.</li>
+          <li>О школе, взрослении и первых чувствах.</li>
+          <li>О том, что даже в трудное время нужно не терять надежду.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="timeline" class="card card--timeline reveal">
+      <h2>Хронология (очень кратко, чтобы было понятно)</h2>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__year">1929</span>
+          <span class="timeline__text">Родилась Анна во Франкфурте-на-Майне.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1933</span>
+          <span class="timeline__text">В Германии к власти пришли нацисты; многим еврейским семьям стало небезопасно.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1934</span>
+          <span class="timeline__text">Семья Франк переехала в Амстердам.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1940</span>
+          <span class="timeline__text">Германия оккупировала Нидерланды.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1942</span>
+          <span class="timeline__text">Семья ушла в укрытие в «заднем доме» у канала Принсенграхт.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1944</span>
+          <span class="timeline__text">Укрытие выдали; семью отправили в концлагеря.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1945</span>
+          <span class="timeline__text">Анна умерла в Берген-Бельзене, незадолго до освобождения лагеря.</span>
+        </li>
+        <li>
+          <span class="timeline__year">1947</span>
+          <span class="timeline__text">Вышла первая публикация дневника на голландском языке.</span>
+        </li>
+      </ol>
+      <p class="note">Даты помогают понять: дневник — это не «старинная сказка», а события XX века.</p>
+    </section>
+
+    <section id="memories" class="card reveal">
+      <h2>Что мне особенно запомнилось</h2>
+      <p>
+        Мне запомнилось, что Анна оставалась доброй и умной, даже когда ей было очень тяжело.
+        Она мечтала стать писателем и хотела, чтобы ее мысли помогали людям.
+        Это вдохновляет меня тоже стараться учиться и не сдаваться.
+      </p>
+      <div class="chips">
+        <button type="button" class="chip" data-fact="1">Интересный факт 1</button>
+        <button type="button" class="chip" data-fact="2">Интересный факт 2</button>
+        <button type="button" class="chip" data-fact="3">Интересный факт 3</button>
+      </div>
+      <p class="fact-box" id="factBox">Нажми на кнопку, чтобы увидеть факт.</p>
+    </section>
+
+    <section id="lessons" class="card reveal">
+      <h2>Чему учит книга</h2>
+      <div class="lesson-list">
+        <div class="lesson-item">Быть сильным даже в сложной ситуации.</div>
+        <div class="lesson-item">Ценить близких людей и дружбу.</div>
+        <div class="lesson-item">Не делить людей по нации и религии.</div>
+        <div class="lesson-item">Беречь мир и помнить историю.</div>
+      </div>
+    </section>
+
+    <section id="glossary" class="card card--yellow reveal">
+      <h2>Мини-словарь (слово — что это значит)</h2>
+      <dl class="glossary">
+        <dt>Дневник</dt>
+        <dd>Записи «для себя» по дням или по настроению; не всегда это школьный дневник с оценками.</dd>
+        <dt>Укрытие / убежище</dt>
+        <dd>Скрытое место, где люди живут тихо, чтобы их не нашли враги.</dd>
+        <dt>Толерантность</dt>
+        <dd>Уважение к людям, даже если у них другая вера, язык или привычки.</dd>
+        <dt>Музей</dt>
+        <dd>Место, где хранят и показывают предметы и рассказы про историю; дом Анны в Амстердаме тоже музей.</dd>
+      </dl>
+    </section>
+
+    <section id="opinion" class="card reveal">
+      <h2>Мое мнение</h2>
+      <p>
+        Я считаю, что эту книгу нужно прочитать школьникам и взрослым.
+        Она помогает понять, как тяжело бывает во время войны, и почему мир так важен.
+        Книга грустная, но очень полезная и добрая.
+      </p>
+      <p>
+        Я советую прочитать «Дневник Анны Франк», потому что после этой книги начинаешь
+        по-другому смотреть на жизнь и больше ценить каждый день.
+      </p>
+    </section>
+
+    <section id="after" class="card card--accent reveal">
+      <h2>После чтения я для себя записал</h2>
+      <ul class="checklist">
+        <li>Хочу меньше жаловаться на мелочи и больше помогать дома.</li>
+        <li>Буду стараться слушать родителей и не обижать младших.</li>
+        <li>Если увижу обиду в классе — лучше скажу учителю или постараюсь не молчать, когда это безопасно.</li>
+        <li>Планирую прочитать ещё одну книгу о войне, но уже с взрослым — чтобы задать вопросы.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <div class="footer__card">
+      <p class="footer__big">Спасибо за внимание!</p>
+      <p class="footer__meta">Работу подготовил: <strong>Кобзарев Тихон</strong>, 5 «З» класс.</p>
+      <button type="button" class="btn btn-primary" data-scroll="body">Наверх</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
